@@ -10,6 +10,6 @@ if (loginForm) {
 
 if (logoutButton) {
   logoutButton.addEventListener("click", () => {
-    window.location.href = "login.html";
+    window.location.href = "index.html";
   });
 }
